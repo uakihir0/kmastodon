@@ -4,7 +4,7 @@ kotest = "6.2.7"
 kotlin = "2.5.0"
 nexus-publish = "2.0.0"
 maven-publish = "0.37.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 [libraries]
 khttpclient = "work.socialhub:khttpclient:0.0.9"
